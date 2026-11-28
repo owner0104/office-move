@@ -75,7 +75,9 @@
     "title": "会議室は何室あればいいのか。人数から決める考え方",
     "angle": "会議の頻度・人数構成・オンライン会議の割合から逆算",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "meeting-room-count",
+    "postedAt": "2026-11-29T09:00:00+09:00"
   },
   {
     "id": 10,
