@@ -43,6 +43,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--felt); outline-
   background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 24px 24px; }
 .hero-plan svg { display: block; width: 100%; height: auto; overflow: visible; }
+.hero-plan img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
 .plan-walls path { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: square; }
 .plan-doors path { fill: none; stroke: var(--graphite); stroke-width: 1; stroke-dasharray: 3 3; }
 .plan-doors .leaf { stroke-dasharray: none; stroke-width: 1.5; }
