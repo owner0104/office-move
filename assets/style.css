@@ -46,7 +46,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--felt); outline-
 .plan-walls path { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: square; }
 .plan-doors path { fill: none; stroke: var(--graphite); stroke-width: 1; stroke-dasharray: 3 3; }
 .plan-doors .leaf { stroke-dasharray: none; stroke-width: 1.5; }
-.plan-furniture rect, .plan-furniture circle { fill: none; stroke: var(--graphite); stroke-width: 1.2; }
+.plan-furniture rect, .plan-furniture circle, .plan-furniture path { fill: none; stroke: var(--graphite); stroke-width: 1.2; }
 .plan-felt rect { fill: var(--felt); opacity: .85; }
 .plan-dims path { fill: none; stroke: var(--graphite); stroke-width: .8; }
 .plan-dims text { font-size: 11px; fill: var(--graphite); text-anchor: middle; letter-spacing: .06em; paint-order: stroke; stroke: var(--paper); stroke-width: 6px; }
