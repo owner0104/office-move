@@ -8,7 +8,7 @@ contact_form_url: "/contact/"   # 移転相談フォームのURL（サイト内�
 adsense_client: ""     # Google AdSense の審査に通ったら ca-pub-XXXXXXXX を入れると、自動広告が表示されます
 # アクセス解析（訪問者数を見るため）。どちらか一方、または両方を入れると計測が始まります。空なら何も読み込みません
 goatcounter_code: ""   # GoatCounter で決めたコード（例: https://officemove.goatcounter.com なら officemove）
-ga_measurement_id: ""  # Google アナリティクスの測定ID（G-XXXXXXXXXX）
+ga_measurement_id: "G-S1BQXL5LWQ"  # Google アナリティクスの測定ID（G-XXXXXXXXXX）
 plugins:
   - jekyll-feed
   - jekyll-sitemap
