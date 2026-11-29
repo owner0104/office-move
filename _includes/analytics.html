@@ -1,0 +1,13 @@
+{%- comment -%} アクセス解析。_config.yml の goatcounter_code / ga_measurement_id が空なら何も出力しません {%- endcomment -%}
+{%- if site.goatcounter_code and site.goatcounter_code != "" %}
+<script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif %}
+{%- if site.ga_measurement_id and site.ga_measurement_id != "" %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_measurement_id }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.ga_measurement_id }}');
+</script>
+{%- endif %}
