@@ -84,7 +84,9 @@
     "title": "フリーアドレスを入れて後悔する会社に共通すること",
     "angle": "目的のない導入、収納不足、座席ルール未整備",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "free-address-regret",
+    "postedAt": "2026-11-30T09:00:00+09:00"
   },
   {
     "id": 11,
