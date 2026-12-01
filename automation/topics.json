@@ -102,7 +102,9 @@
     "title": "移転の社内説明資料を、AIを使って30分で作る手順",
     "angle": "具体的な指示文と、AIに任せない部分",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "ai-move-announcement",
+    "postedAt": "2026-12-02T09:00:00+09:00"
   },
   {
     "id": 13,
