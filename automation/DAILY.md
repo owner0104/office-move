@@ -44,3 +44,11 @@ tags: [3つ]
 ## 5. 公開
 - `git add -A && git commit -m "記事追加: タイトル" && git push` で main ブランチに反映する（GitHub Pages が自動で公開します）
 - push に失敗したら、`git pull --rebase` してからもう一度 push する
+
+## 6. 社内共有用の1枚（PowerPoint）
+- 公開が終わったら、記事の簡易版を PowerPoint 1枚で作り、持ち主にファイルで送る（リポジトリには入れない）
+- pptx スキルを読み込み、automation/slide/example.json を参考に今日の記事の data.json を作業用フォルダに作る
+  - title は記事タイトル、lead は「結論」を1〜2文、steps は記事の見出しを3〜5個（見出しは短く、説明は20字前後）、todo は「今日やること」、url は公開URL
+- `node automation/slide/build.js data.json office-move-YYYY-MM-DD.pptx <pptxスキルのscriptsディレクトリ>` で作り、スキルの validate.py と画像化で、はみ出し・重なりがないことを確認する
+- スライドの文字にも NGワードが含まれていないことを grep で確認する
+- SendUserFile でファイルを送る
