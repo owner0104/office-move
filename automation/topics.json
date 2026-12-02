@@ -111,7 +111,9 @@
     "title": "ネットワークと電話の移設で、よく起きるトラブルと防ぎ方",
     "angle": "回線の開通日、工事の順番、当日つながらない原因",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "network-phone-move",
+    "postedAt": "2026-12-03T09:00:00+09:00"
   },
   {
     "id": 14,
