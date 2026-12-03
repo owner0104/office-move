@@ -120,7 +120,9 @@
     "title": "家具は買い替えるか、今のものを使うか。判断の基準",
     "angle": "状態・統一感・費用・廃棄費用のバランス",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "furniture-reuse-or-replace",
+    "postedAt": "2026-12-04T09:00:00+09:00"
   },
   {
     "id": 15,
