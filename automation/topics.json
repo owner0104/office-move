@@ -154,7 +154,9 @@
     "title": "採用に効くオフィスと、効かないオフィスの違い",
     "angle": "見学時に候補者が見ている場所。お金をかけるべき場所とかけなくてよい場所",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "office-for-recruiting",
+    "postedAt": "2026-12-07T09:00:00+09:00"
   },
   {
     "id": 19,
