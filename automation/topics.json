@@ -172,7 +172,9 @@
     "title": "移転当日のタイムライン。前日から翌朝までの動き方",
     "angle": "引越し・設備・社員への連絡の順番",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "move-day-timeline",
+    "postedAt": "2026-12-09T09:00:00+09:00"
   },
   {
     "id": 21,
