@@ -181,7 +181,9 @@
     "title": "消防・防災の観点で、工事後に指摘されやすいポイント",
     "angle": "間仕切り変更と感知器・避難経路。早めに確認する理由",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "fire-safety-layout-check",
+    "postedAt": "2026-12-10T09:00:00+09:00"
   },
   {
     "id": 22,
