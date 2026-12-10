@@ -190,7 +190,9 @@
     "title": "工期が延びる移転プロジェクトには、よくある共通点があります",
     "angle": "決定の遅れ、仕様変更、ビル側の承認。現場で見たパターン（特定できない形で）",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "project-delay-patterns",
+    "postedAt": "2026-12-11T09:00:00+09:00"
   },
   {
     "id": 23,
