@@ -199,7 +199,9 @@
     "title": "移転の打合せ議事録をAIで自動化する方法",
     "angle": "録音→文字起こし→決定事項と宿題の抽出。指示文の例",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "ai-meeting-minutes",
+    "postedAt": "2026-12-12T09:00:00+09:00"
   },
   {
     "id": 24,
