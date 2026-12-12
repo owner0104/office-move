@@ -215,7 +215,9 @@
     "title": "レイアウト図の見方。総務の方が最低限押さえる5つの記号と寸法",
     "angle": "通路幅、扉の開き、コンセント位置",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "layout-drawing-basics",
+    "postedAt": "2026-12-13T09:00:00+09:00"
   },
   {
     "id": 26,
