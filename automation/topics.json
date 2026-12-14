@@ -233,7 +233,9 @@
     "title": "移転後3か月でやる効果測定。やりっぱなしにしないために",
     "angle": "利用率、満足度、会議室の稼働の見方",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "post-move-evaluation",
+    "postedAt": "2026-12-15T09:00:00+09:00"
   },
   {
     "id": 28,
