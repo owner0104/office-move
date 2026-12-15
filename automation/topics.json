@@ -242,7 +242,9 @@
     "title": "うまくいく移転担当者に共通する、3つの習慣",
     "angle": "決める期限を先に決める、社内の窓口を一本化、記録を残す",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "project-owner-habits",
+    "postedAt": "2026-12-16T09:00:00+09:00"
   },
   {
     "id": 29,
