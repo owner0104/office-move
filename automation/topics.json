@@ -258,7 +258,9 @@
     "title": "オフィス移転で「やってよかった」と言われること、「やらなくてよかった」こと",
     "angle": "現場で聞いた声をもとに、優先順位のつけ方",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "move-priorities",
+    "postedAt": "2026-12-17T09:00:00+09:00"
   },
   {
     "id": 31,
