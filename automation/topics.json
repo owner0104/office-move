@@ -276,7 +276,9 @@
     "title": "移転プロジェクトの社内体制。誰を巻き込み、誰が決めるか",
     "angle": "決裁者・窓口・部門代表の役割分担",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "move-project-team",
+    "postedAt": "2026-12-19T09:00:00+09:00"
   },
   {
     "id": 33,
