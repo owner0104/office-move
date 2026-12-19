@@ -285,7 +285,9 @@
     "title": "旧オフィスの退去立会いで、当日慌てないための準備",
     "angle": "立会いの流れ、写真記録、鍵の返却",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "move-out-inspection",
+    "postedAt": "2026-12-20T09:00:00+09:00"
   },
   {
     "id": 34,
