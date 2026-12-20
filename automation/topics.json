@@ -294,7 +294,9 @@
     "title": "移転時の書類整理。捨てる・電子化する・持っていくの決め方",
     "angle": "保存期間の確認と、部門ごとの進め方",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "document-sorting-before-move",
+    "postedAt": "2026-12-21T09:00:00+09:00"
   },
   {
     "id": 35,
