@@ -303,7 +303,9 @@
     "title": "移転に伴う住所変更の手続き一覧。漏れやすい届け出",
     "angle": "登記・取引先・Webサイト・名刺などの順番",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "address-change-checklist",
+    "postedAt": "2026-12-22T09:00:00+09:00"
   },
   {
     "id": 36,
