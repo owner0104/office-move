@@ -312,7 +312,9 @@
     "title": "オフィスの照明計画。明るさと色で働きやすさは変わります",
     "angle": "執務・会議・休憩で照明を分ける考え方",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "office-lighting-plan",
+    "postedAt": "2026-12-23T09:00:00+09:00"
   },
   {
     "id": 37,
