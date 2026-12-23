@@ -321,7 +321,9 @@
     "title": "オフィスの音の悩み。うるさい・聞こえすぎるを防ぐ工夫",
     "angle": "吸音・間仕切り・席の配置で対策する",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "office-noise-control",
+    "postedAt": "2026-12-24T09:00:00+09:00"
   },
   {
     "id": 38,
