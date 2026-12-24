@@ -330,7 +330,9 @@
     "title": "Web会議用の個室ブースは何台必要か。決め方と注意点",
     "angle": "利用記録からの台数の出し方、設置条件",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "web-meeting-booth-count",
+    "postedAt": "2026-12-25T09:00:00+09:00"
   },
   {
     "id": 39,
