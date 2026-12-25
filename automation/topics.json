@@ -339,7 +339,9 @@
     "title": "移転後の座席ルール。決めておかないと起きる困りごと",
     "angle": "席の固定・予約・荷物の置き方",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "seat-rules-after-move",
+    "postedAt": "2026-12-26T09:00:00+09:00"
   },
   {
     "id": 40,
