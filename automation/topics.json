@@ -375,7 +375,9 @@
     "title": "オフィス移転の引越し業者との打合せで決めること",
     "angle": "梱包ルール、搬出入の時間、養生",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "moving-company-meeting",
+    "postedAt": "2026-12-30T09:00:00+09:00"
   },
   {
     "id": 44,
