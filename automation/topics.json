@@ -384,7 +384,9 @@
     "title": "移転のリスク一覧。工程・費用・人の3つで洗い出す",
     "angle": "よくあるリスクと、先に打てる手",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "move-risk-list",
+    "postedAt": "2026-12-31T09:00:00+09:00"
   },
   {
     "id": 45,
