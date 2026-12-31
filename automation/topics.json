@@ -393,7 +393,9 @@
     "title": "ビル管理会社との付き合い方。工事前に確認する申請と規則",
     "angle": "工事申請、作業時間、搬入経路",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "building-management-rules",
+    "postedAt": "2027-01-01T09:00:00+09:00"
   },
   {
     "id": 46,
