@@ -402,7 +402,9 @@
     "title": "移転の打合せで聞かれる用語集。総務の方向けの最低限",
     "angle": "よく出る専門用語を一言で説明",
     "type": "free",
-    "status": "todo"
+    "status": "done",
+    "slug": "office-move-glossary",
+    "postedAt": "2027-01-02T09:00:00+09:00"
   },
   {
     "id": 47,
